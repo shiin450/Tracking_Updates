@@ -1,0 +1,8 @@
+# pages whose new links you want to be alerted about
+https://www.icao.int/MID
+https://www.icao.int/APAC
+https://www.icao.int/WACAF
+https://www.icao.int/SAM
+https://www.icao.int/NACC
+https://www.icao.int/ESAF
+https://www.icao.int/EURNAT

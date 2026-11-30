@@ -1,1 +1,281 @@
-
+notam
+icao
+Aviation
+Air transport
+civil aviation
+air transport
+air navigation
+air traffic control
+air traffic management
+air traffic services
+air traffic controller
+airspace management
+flight information region
+aeronautical information
+aviation safety
+aviation security
+aviation authority
+aviation regulator
+aviation training
+aviation industry
+airport operations
+aerodrome
+airline
+air operator
+air cargo
+aircraft
+flight operations
+airworthiness
+air accident investigation
+air services agreement
+airline licensing
+ICAO
+IATA
+CANSO
+IFATCA
+IFALPA
+ACI World
+ACI Africa
+AFCAC
+AFRAA
+EASA
+EUROCONTROL
+ASECNA
+ATNS
+ACAO
+Arab Civil Aviation Organization
+ICAO ESAF
+ICAO Nairobi
+ICAO Cairo
+ICAO Global Aviation Training
+ICAO TRAINAIR PLUS
+ICAO NGAP
+ICAO State Letter
+RASG-AFI
+APIRG
+GANP
+GASP
+SAATM
+Yamoussoukro Decision
+Chicago Convention
+USOAP
+ICAO audit
+ICAO Council
+ICAO Assembly
+Air Navigation Conference
+Air Navigation Commission
+Somali Civil Aviation Authority
+Somaliland civil aviation
+Ethiopian Civil Aviation Authority
+Kenya Civil Aviation Authority
+Djibouti civil aviation
+Uganda Civil Aviation Authority
+Tanzania Civil Aviation Authority
+UAE GCAA
+GACA Saudi
+Egypt civil aviation
+Yemen civil aviation
+aeronautical information management
+aeronautical information service
+AIP supplement
+AIP amendment
+electronic AIP
+digital AIP
+AIRAC
+NOTAM
+digital NOTAM
+NOTAM modernization
+SNOWTAM
+ASHTAM
+AIXM
+FIXM
+IWXXM
+aeronautical data quality
+aeronautical data chain
+electronic terrain and obstacle data
+aerodrome mapping database
+aeronautical chart
+Annex 15
+PANS-AIM
+AIM transition
+AIM competency
+AIS personnel
+aeronautical information circular
+airspace design
+airspace redesign
+airspace classification
+flexible use of airspace
+civil-military airspace
+upper information region
+free route airspace
+performance-based navigation
+RNP approach
+RNAV
+standard instrument departure
+continuous descent operations
+air traffic flow management
+collaborative decision making airport
+aviation system block upgrades
+ATM contingency
+airspace closure
+airspace reopening
+airspace restriction
+conflict zone airspace
+overflight charges
+en-route charges
+ATS delegation
+ATC simulator
+ATCO training
+ATCO licensing
+air traffic controller training
+ADS-B
+space-based ADS-B
+ADS-C
+CPDLC
+controller pilot data link
+multilateration
+secondary surveillance radar
+GNSS interference aviation
+GPS jamming aircraft
+GNSS spoofing aviation
+satellite navigation aviation
+SBAS aviation
+GBAS
+instrument landing system
+VOR minimum operating network
+aeronautical spectrum
+aviation spectrum
+aeronautical telecommunication network
+AMHS
+AFTN
+State Safety Programme
+safety management system aviation
+aviation safety oversight
+continuous monitoring approach ICAO
+significant safety concern
+runway safety
+runway excursion
+loss of control in flight
+controlled flight into terrain
+aviation safety data
+just culture aviation
+accident investigation ICAO
+Annex 13
+Annex 17
+Annex 19
+Annex 14
+Annex 9
+aviation cybersecurity
+airport security
+ICAO USAP
+air cargo security
+passenger facilitation ICAO
+civil aviation regulations
+aviation legislation
+aerodrome certification
+aerodrome safety
+airport master plan
+aerodrome emergency plan
+wildlife hazard airport
+bird strike
+rescue and firefighting aerodrome
+airport PPP
+airport concession
+airport slot
+ground handling safety
+apron management
+airport capacity
+airport development Africa
+air operator certificate
+bilateral air services
+open skies
+fifth freedom
+airline start-up
+aviation insurance
+aircraft leasing
+Cape Town Convention aircraft
+air connectivity Africa
+airline safety ban
+EU Air Safety List
+IOSA
+IATA AGM
+AFRAA assembly
+Africa Aviation Summit
+Aviation Africa
+Routes Africa
+Routes World
+Wings of Change IATA
+Air Services Negotiation Conference
+aviation Horn of Africa
+Red Sea aviation
+drone regulation
+unmanned aircraft systems regulation
+RPAS
+U-space
+unmanned traffic management
+BVLOS
+counter-drone airport
+advanced air mobility
+eVTOL
+urban air mobility
+vertiport
+commercial space operations airspace
+remote tower
+digital tower
+AI air traffic
+artificial intelligence aviation
+sustainable aviation fuel
+CORSIA
+aviation emissions
+net zero aviation
+ICAO CAEP
+aircraft noise
+green airport
+aeronautical meteorology
+aviation weather
+SIGMET
+volcanic ash aviation
+space weather aviation
+WMO aviation
+NOTAM issued
+airspace violation
+FIR dispute
+air corridor closure
+temporary flight restrictions
+air traffic control outage
+radar failure ATC
+EASA conflict zone information bulletin
+CZIB
+ICAO safety bulletin
+aviation workshop
+aviation seminar
+aviation webinar
+aviation symposium
+aviation conference
+aviation forum
+aviation summit
+aviation training course
+aviation capacity building
+aviation fellowship
+aviation scholarship
+aviation call for papers
+air navigation workshop
+air traffic management seminar
+air transport conference
+ICAO workshop
+ICAO seminar
+ICAO webinar
+ICAO symposium
+ICAO regional seminar
+CANSO workshop
+IATA training
+ACI Africa conference
+AFCAC workshop
+civil aviation workshop
+civil aviation training
+civil aviation fully funded
+aeronautical information workshop
+AIM training course
+NOTAM training
+airspace workshop
+airport conference Africa

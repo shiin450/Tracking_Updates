@@ -6,3 +6,7 @@ https://www.icao.int/SAM
 https://www.icao.int/NACC
 https://www.icao.int/ESAF
 https://www.icao.int/EURNAT
+https://www.icao.int/MID/meetings
+https://www.icao.int/WACAF/meetings2026
+https://www.icao.int/ESAF/meetings
+https://www.icao.int/events

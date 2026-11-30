@@ -1,1 +1,4 @@
+# example feeds, replace with yours
+https://feeds.bbci.co.uk/news/world/africa/rss.xml
+https://www.icao.int/Newsroom/Pages/RSS.aspx
 
